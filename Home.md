@@ -21,15 +21,19 @@ An R-Tree is a data structure used primarily for spatial data, such as latitude 
 ![](https://dsergio.co/portfolio/site/images/rtree_example_uscitiesN5000.png)
 
 *A large (5k) 2D dataset of US Cities. The colors are rainbow-sorted by depth*
+<br /><br /><br />
 
 ![](https://dsergio.co/portfolio/site/images/rtree_3d.png)
 
 *A small 3D dataset rendered using Three.js*
+<br /><br /><br />
 
 ![](https://dsergio.co/portfolio/site/images/example_us_cities_search1.png)
 
 *A 2D dataset of US Cities with labels. The red dashed line and list are query result.*
+<br /><br /><br />
 
 ![](https://dsergio.co/portfolio/site/images/rtree_example_uscities2.png)
 
 *A 2D dataset of US Cities without labels. The red dashed line and list are query result.*
+<br /><br /><br />
