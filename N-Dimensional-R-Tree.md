@@ -2,14 +2,14 @@
 
 ## N-Dimensional R-Tree in Java with Configurable Storage and Configurable Split Algorithms
 
+Web app: <a href = "http://dsergio-rtree-app.azurewebsites.net/RTree/">http://dsergio-rtree-app.azurewebsites.net/RTree/</a>
+
 An R-Tree is a data structure used primarily for spatial data, such as latitude and longitude, grouped in a minimum bounding rectangle. The structure allows for fast O(log<sub>M</sub>n) querying by boundaries. For example, one might want to query all landmarks on a map that fall within a geographical region. This structure is designed for such queries.
 
 * N-Dimensional R-Tree structure which can store spatial data in an R-Tree structure with configurable storage, such as Amazon AWS DynamoDB, MySQL, Sqlite, In-Memory, etc., using Java.
 * The split algorithm as well as the storage type can be configured. New algorithms and storage types can be easily added.
 * Possible extensions of this project: The data type (spatial in this case) could be changed, either in number of dimensions or in type of data. This structure could be used to calculate clusters of sets of binary attribute data, or other data types. I hope to use binary attribute data for dissimilarity measurements. Instead of using an "x" or "y" label, a binary attribute might be "Medical Test 1", "Medical Test 2", ..., "Medical Test 100" each of which could be positive or negative. These attributes then could be measured against another set of attributes to calculate "distance" or dissimilarity. 
-* In Progress: RESTful HTTP API using Spring MVC, Generics, Web Application using three.js, custom compareTo and distanceTo methods
-* Future: Front-end using ReactJS or similar framework.
-* This project uses Maven for build and project dependencies, such as JSON, JDBC and AWS DynamoDB.
+* In Progress: REST API using Spring Boot, Generics and additional types with compareTo and distanceTo methods, .NET Core Web App using three.js, VueJS
 
 ### Properties of RTree:
 * Depth-balanced
