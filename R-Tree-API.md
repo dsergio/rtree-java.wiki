@@ -1,0 +1,1 @@
+URL: http://dsergio-rtree-api-boot.azurewebsites.net/swagger-ui/index.html
