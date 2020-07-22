@@ -2,7 +2,7 @@
 
 ## N-Dimensional R-Tree in Java with Configurable Storage and Configurable Split Algorithms
 
-Web app: <a href = "https://dsergio-rtree-app.azurewebsites.net/RTree/">http://dsergio-rtree-app.azurewebsites.net/RTree/</a>
+Web app: <a href = "https://dsergio-rtree-app.azurewebsites.net/RTree/">https://dsergio-rtree-app.azurewebsites.net/RTree/</a>
 
 An R-Tree is a data structure used primarily for spatial data, such as latitude and longitude, grouped in a minimum bounding rectangle. The structure allows for fast O(log<sub>M</sub>n) querying by boundaries. For example, one might want to query all landmarks on a map that fall within a geographical region. This structure is designed for such queries.
 
